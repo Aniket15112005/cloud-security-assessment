@@ -1,0 +1,228 @@
+CLOUD SECURITY ASSESSMENT – NETWORKING NOTES
+
+Project:
+Conduct Comprehensive Cloud Security Assessment and Hardening (Multi-Cloud)
+
+Cloud Platforms:
+
+* Amazon Web Services (AWS)
+* Microsoft Azure
+
+Assessment Area:
+Networking Security and Data Protection
+
+======================================================================
+
+OVERVIEW
+
+Networking security is a critical component of cloud security. Improperly
+configured networking resources can expose systems, applications, and data
+to unauthorized access from the internet.
+
+The purpose of this assessment was to review network configurations,
+firewall rules, resource exposure, segmentation controls, and data
+protection mechanisms across AWS and Azure environments.
+
+======================================================================
+
+AWS NETWORKING COMPONENTS REVIEWED
+
+1. Virtual Private Cloud (VPC)
+
+   * Reviewed VPC configuration
+   * Examined network boundaries
+   * Assessed isolation of cloud resources
+
+2. Security Groups
+
+   * Reviewed inbound rules
+   * Reviewed outbound rules
+   * Identified publicly accessible ports
+   * Evaluated least privilege principles
+
+3. Network Access Controls (NACLs)
+
+   * Reviewed subnet-level traffic filtering
+   * Assessed network access restrictions
+
+4. EC2 Network Exposure
+
+   * Verified internet accessibility
+   * Reviewed public IP assignments
+   * Checked remote management exposure
+
+======================================================================
+
+AZURE NETWORKING COMPONENTS REVIEWED
+
+1. Virtual Networks (VNets)
+
+   * Reviewed network architecture
+   * Assessed resource isolation
+
+2. Network Security Groups (NSGs)
+
+   * Examined inbound traffic rules
+   * Examined outbound traffic rules
+   * Identified unrestricted access rules
+
+3. Azure Resource Connectivity
+
+   * Evaluated public-facing services
+   * Assessed external access controls
+
+======================================================================
+
+NETWORK SECURITY FINDINGS
+
+Finding ID: NET-001
+
+Title:
+Public Network Exposure Review
+
+Severity:
+High
+
+Description:
+Network access configurations were reviewed to identify resources
+accessible from the public internet.
+
+Risk:
+Unrestricted internet exposure increases attack surface and the
+likelihood of unauthorized access attempts.
+
+Recommendation:
+Restrict access to trusted IP ranges whenever possible.
+
+Status:
+Reviewed
+
+---
+
+Finding ID: NET-002
+
+Title:
+Security Group Configuration Review
+
+Severity:
+Medium
+
+Description:
+Security Groups and NSGs were reviewed to verify firewall configurations.
+
+Risk:
+Overly permissive firewall rules may allow unauthorized connectivity.
+
+Recommendation:
+Apply least privilege network access principles.
+
+Status:
+Reviewed
+
+---
+
+Finding ID: NET-003
+
+Title:
+Network Segmentation Assessment
+
+Severity:
+Medium
+
+Description:
+Network segmentation controls were evaluated.
+
+Risk:
+Insufficient segmentation can enable lateral movement following
+a successful compromise.
+
+Recommendation:
+Separate workloads into dedicated subnets and network segments.
+
+Status:
+Reviewed
+
+======================================================================
+
+DATA PROTECTION REVIEW
+
+Storage resources were assessed to determine whether security controls
+were applied to protect sensitive information.
+
+Resources Reviewed:
+
+AWS
+
+* Amazon S3 Buckets
+
+Azure
+
+* Storage Accounts
+
+Areas Evaluated:
+
+* Public Access Settings
+* Access Control Policies
+* Encryption at Rest
+* Encryption in Transit
+* Permission Configuration
+
+======================================================================
+
+ENCRYPTION REVIEW
+
+Encryption at Rest
+
+Purpose:
+Protect stored data against unauthorized access.
+
+Assessment Result:
+Encryption controls were verified on storage resources.
+
+Status:
+Compliant
+
+---
+
+Encryption in Transit
+
+Purpose:
+Protect data during communication between systems.
+
+Assessment Result:
+HTTPS/TLS protections were reviewed.
+
+Status:
+Compliant
+
+======================================================================
+
+NETWORK SECURITY BEST PRACTICES
+
+1. Restrict public access whenever possible.
+2. Use Security Groups and NSGs as primary firewall controls.
+3. Apply least privilege networking principles.
+4. Implement network segmentation.
+5. Monitor network activity continuously.
+6. Enable logging for network-related events.
+7. Encrypt sensitive data at rest and in transit.
+8. Regularly review firewall and access control rules.
+9. Remove unnecessary public IP assignments.
+10. Conduct periodic cloud security assessments.
+
+======================================================================
+
+ASSESSMENT CONCLUSION
+
+The networking and data protection assessment identified opportunities
+to strengthen cloud security through improved access control, reduced
+resource exposure, enhanced segmentation, and continued enforcement of
+encryption standards.
+
+The cloud environment demonstrates an acceptable networking security
+posture and aligns with recommended cloud security practices. Ongoing
+monitoring and periodic reviews are recommended to maintain security
+and compliance as the environment evolves.
+
+======================================================================
+END OF NETWORKING NOTES

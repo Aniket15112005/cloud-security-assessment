@@ -1,0 +1,10 @@
+Cloud Provider,Resource Type,Resource Name,Purpose,Security Assessment Area
+AWS,EC2 Instance,Security-Lab-EC2,Test virtual machine for security assessment,Network Security
+AWS,S3 Bucket,Security-lab-aniket-20266789,Object storage assessment,Data Protection
+AWS,IAM User,Administrator User,Administrative account review,IAM Assessment
+AWS,IAM Role,AWS Service Role,Permission review,IAM Assessment
+AWS,IAM Policy,AWS Managed Policy,Access control assessment,IAM Assessment
+AWS,VPC,Default VPC,Network boundary assessment,Network Security
+AWS,Security Group,Default Security Group,Firewall rule assessment,Network Security
+AWS,CloudTrail,CloudTrail Audit Logs,Audit logging assessment,Logging and Compliance
+AWS,CloudWatch,CloudWatch Monitoring,Monitoring assessment,Logging and Compliance

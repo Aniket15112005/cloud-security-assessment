@@ -1,0 +1,214 @@
+CLOUD SECURITY ASSESSMENT FINDINGS TRACKER
+Project: Conduct Comprehensive Cloud Security Assessment and Hardening (Multi-Cloud)
+
+Assessment Date: June 2026
+Cloud Providers: AWS & Microsoft Azure
+
+======================================================================
+FINDING ID: IAM-001
+CATEGORY: Identity & Access Management
+TITLE: Multi-Factor Authentication Review
+SEVERITY: HIGH
+
+DESCRIPTION:
+Privileged cloud accounts were reviewed to verify Multi-Factor Authentication
+(MFA) status. MFA is a critical security control that protects against
+credential theft, phishing attacks, and unauthorized access.
+
+RISK:
+Compromised credentials may lead to unauthorized administrative access.
+
+RECOMMENDATION:
+Enable MFA for all privileged and administrative accounts.
+
+STATUS:
+Reviewed / Remediated
+
+======================================================================
+FINDING ID: IAM-002
+CATEGORY: Identity & Access Management
+TITLE: Excessive Permissions Review
+SEVERITY: HIGH
+
+DESCRIPTION:
+IAM policies and role assignments were reviewed to identify permissions that
+exceeded operational requirements.
+
+RISK:
+Excessive permissions may enable privilege escalation, data exposure, and
+unauthorized resource modifications.
+
+RECOMMENDATION:
+Apply Least Privilege Access principles and conduct regular permission reviews.
+
+STATUS:
+Reviewed
+
+======================================================================
+FINDING ID: IAM-003
+CATEGORY: Identity & Access Management
+TITLE: Access Key Management Review
+SEVERITY: MEDIUM
+
+DESCRIPTION:
+Access keys and service credentials were reviewed for lifecycle management and
+security best practices.
+
+RISK:
+Long-lived credentials increase the risk of unauthorized access if exposed.
+
+RECOMMENDATION:
+Rotate credentials regularly and remove unused access keys.
+
+STATUS:
+Reviewed
+
+======================================================================
+FINDING ID: NET-001
+CATEGORY: Networking Security
+TITLE: Public Network Exposure Review
+SEVERITY: HIGH
+
+DESCRIPTION:
+Network Security Groups and Security Groups were reviewed for unrestricted
+internet exposure.
+
+RISK:
+Publicly accessible services increase attack surface and exposure to threats.
+
+RECOMMENDATION:
+Restrict access using approved IP ranges and least exposure principles.
+
+STATUS:
+Reviewed
+
+======================================================================
+FINDING ID: NET-002
+CATEGORY: Networking Security
+TITLE: Network Segmentation Assessment
+SEVERITY: MEDIUM
+
+DESCRIPTION:
+Virtual network segmentation and subnet configurations were reviewed.
+
+RISK:
+Insufficient segmentation may allow lateral movement following compromise.
+
+RECOMMENDATION:
+Implement workload separation and network segmentation controls.
+
+STATUS:
+Reviewed
+
+======================================================================
+FINDING ID: DATA-001
+CATEGORY: Data Protection
+TITLE: Storage Access Review
+SEVERITY: MEDIUM
+
+DESCRIPTION:
+Cloud storage resources were assessed for public accessibility and permission
+configuration.
+
+RISK:
+Misconfigured storage may expose sensitive data.
+
+RECOMMENDATION:
+Block public access and enforce least privilege permissions.
+
+STATUS:
+Reviewed
+
+======================================================================
+FINDING ID: DATA-002
+CATEGORY: Data Protection
+TITLE: Encryption Assessment
+SEVERITY: LOW
+
+DESCRIPTION:
+Encryption controls for data at rest and in transit were reviewed.
+
+RISK:
+Unencrypted resources may expose sensitive information.
+
+RECOMMENDATION:
+Maintain encryption across all cloud resources and services.
+
+STATUS:
+Compliant
+
+======================================================================
+FINDING ID: LOG-001
+CATEGORY: Logging & Monitoring
+TITLE: Audit Logging Verification
+SEVERITY: LOW
+
+DESCRIPTION:
+CloudTrail and Azure Activity Logs were reviewed to ensure audit logging
+capabilities were operational.
+
+RISK:
+Insufficient logging limits forensic investigation capabilities.
+
+RECOMMENDATION:
+Maintain audit logging and appropriate retention policies.
+
+STATUS:
+Compliant
+
+======================================================================
+FINDING ID: LOG-002
+CATEGORY: Logging & Monitoring
+TITLE: Monitoring and Alerting Review
+SEVERITY: MEDIUM
+
+DESCRIPTION:
+Cloud monitoring services were reviewed for visibility and alerting
+capabilities.
+
+RISK:
+Security incidents may go undetected without appropriate monitoring.
+
+RECOMMENDATION:
+Implement alerts for authentication failures, privilege changes, and
+suspicious activity.
+
+STATUS:
+Reviewed
+
+======================================================================
+FINDING ID: COMP-001
+CATEGORY: Compliance
+TITLE: CIS Benchmark Alignment Review
+SEVERITY: MEDIUM
+
+DESCRIPTION:
+Cloud configurations were reviewed against CIS Benchmark security principles.
+
+RISK:
+Misalignment with recognized security frameworks may increase risk exposure.
+
+RECOMMENDATION:
+Continue implementing CIS Benchmark recommendations and periodic compliance
+reviews.
+
+STATUS:
+In Progress
+
+======================================================================
+
+SUMMARY
+
+Total Findings: 10
+
+HIGH SEVERITY   : 3
+MEDIUM SEVERITY : 5
+LOW SEVERITY    : 2
+
+Overall Risk Rating: MEDIUM
+
+Assessment Result:
+The cloud environment demonstrates an acceptable security posture following
+assessment and hardening activities. Continued monitoring, periodic reviews,
+and implementation of cloud security best practices are recommended to
+maintain long-term security and compliance.

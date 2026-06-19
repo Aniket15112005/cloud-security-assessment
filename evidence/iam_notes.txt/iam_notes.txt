@@ -1,0 +1,21 @@
+AWS IAM Assessment
+
+User: admin-user
+
+Attached Policies:
+- AdministratorAccess
+
+Console Access:
+Disabled
+
+Access Keys:
+None
+
+Finding:
+User has full administrative privileges (AdministratorAccess).
+
+Risk:
+High
+
+Reason:
+Violation of least privilege principle. If the account is compromised, an attacker gains unrestricted access to AWS resources.
